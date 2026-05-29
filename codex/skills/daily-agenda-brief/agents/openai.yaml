@@ -1,0 +1,12 @@
+interface:
+  display_name: "Daily Agenda Brief"
+  short_description: "Today tasks and calendar in one brief"
+  default_prompt: "Use $daily-agenda-brief to summarize my tasks and calendar for today."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "ticktick"
+      description: "TickTick MCP plugin for reading today's undone tasks."
+    - type: "mcp"
+      value: "google-calendar"
+      description: "Google Calendar plugin for reading today's events."

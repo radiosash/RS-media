@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Personality Page"
+  short_description: "Оформляет распаковку личности в Notion"
+  default_prompt: "Use $notion-personality-unpacking-page to turn this finished personality unpacking material into a polished Notion page."

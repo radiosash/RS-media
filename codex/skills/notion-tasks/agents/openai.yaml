@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Tasks"
+  short_description: "Work with your Notion task database"
+  default_prompt: "Use $notion-tasks to add and manage tasks in my Notion task list."

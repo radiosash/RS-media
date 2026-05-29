@@ -1,0 +1,4 @@
+interface:
+  display_name: "Post Copywriter"
+  short_description: "Посты и редактура без AI-воды"
+  default_prompt: "Use $post-copywriter to write or edit a Russian blog post with one clear thought, reader context, logic check, and clean human phrasing."

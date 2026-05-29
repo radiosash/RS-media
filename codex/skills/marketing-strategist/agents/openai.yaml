@@ -1,0 +1,4 @@
+interface:
+  display_name: "Стратег"
+  short_description: "Поэтапная стратегия соцсетей без раздувания контекста"
+  default_prompt: "Use $marketing-strategist in staged, context-safe mode: first read only the most relevant project analytics, build a signal map, then add demand and competitor research in small batches before producing a 90-day social promotion strategy."

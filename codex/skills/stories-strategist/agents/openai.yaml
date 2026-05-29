@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stories Strategist"
+  short_description: "Сторис-цепочки, прогревы и переливы"
+  default_prompt: "Use $stories-strategist to design a concise Instagram Stories chain for trust, engagement, sales, diagnostics, or Telegram traffic."

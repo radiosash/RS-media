@@ -1,0 +1,4 @@
+interface:
+  display_name: "9 Screens Content Map"
+  short_description: "Строит 9 экранов и финальные 27 системных тем"
+  default_prompt: "Use $nine-screens-content-map for my project: identify the system-map object, gather the needed historical factbank, build the full 9-screen matrix, and produce exactly 27 ready systemic themes, three per screen."

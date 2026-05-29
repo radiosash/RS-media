@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Analytics Strategist"
+  short_description: "Аналитика контента и тесты"
+  default_prompt: "Use $content-analytics-strategist to analyze content statistics, find patterns in topics, hooks, CTAs, and plan A/B tests for the next period."

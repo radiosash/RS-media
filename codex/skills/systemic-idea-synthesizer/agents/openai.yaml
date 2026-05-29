@@ -1,0 +1,4 @@
+interface:
+  display_name: "Systemic Idea Synthesizer"
+  short_description: "Обогащает готовые темы 9 экранов аудиторными точками"
+  default_prompt: "Use $systemic-idea-synthesizer only for the separate enrichment stage: take an existing final table of 27 nine-screens themes as the source of truth and add audience points, live phrases, audit themes, product bridges, and checks without rebuilding the themes."

@@ -1,0 +1,13 @@
+.DS_Store
+*.log
+
+# Local/private Codex runtime state. Do not commit credentials or caches.
+auth.json
+config.toml
+hooks.json
+models_cache.json
+.codex-global-state.json
+vendor_imports/
+plugins/
+sessions/
+history.jsonl

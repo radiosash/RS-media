@@ -1,0 +1,7 @@
+interface:
+  display_name: "Life Stories Director"
+  short_description: "Живые сторис с визуалами и контактом."
+  default_prompt: "Use $life-stories-director to build a живую сторис-цепочку с личным входом, визуалами, текстом на экране, речью, интерактивом и мостом к контенту."
+
+policy:
+  allow_implicit_invocation: true

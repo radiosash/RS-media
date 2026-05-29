@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personality Brand Unpacking"
+  short_description: "Распаковка личности и блога"
+  default_prompt: "Используй $personality-brand-unpacking, чтобы разобрать материалы клиента: личность, экспертную роль, отличие, позиционирование, голос в блоге, контентные опоры и финальную таблицу."

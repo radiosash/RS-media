@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blog Idea Curator"
+  short_description: "Куратор сильных идей для блога"
+  default_prompt: "Use $blog-idea-curator to turn audience insights, raw thoughts, and competitor observations into strong blog ideas."

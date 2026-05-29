@@ -1,0 +1,4 @@
+interface:
+  display_name: "Сценарист медицинских Reels"
+  short_description: "Живые Reels-сценарии для медмаркетинга"
+  default_prompt: "Используй $med-reels-scenarist, чтобы придумать темы, хуки и короткие сценарии Reels для моего медицинского блога."

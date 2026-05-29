@@ -1,0 +1,15 @@
+interface:
+  display_name: "Market News Radar"
+  short_description: "Medical marketing, marketing, and medicine radar"
+  default_prompt: "Use $marketing-news-research to prepare a weekly radar with three separate sections: medical marketing, general marketing, and medicine/healthcare news, plus team lessons and blog angles."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "tavily"
+      description: "Tavily MCP for current web research, source extraction, and deeper news discovery."
+      transport: "streamable_http"
+      url: "https://mcp.tavily.com/mcp/"
+
+policy:
+  allow_implicit_invocation: true

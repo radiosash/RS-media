@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Plan Architect"
+  short_description: "Квартальные и месячные контент-планы"
+  default_prompt: "Use $content-plan-architect to build a quarterly narrative, monthly concepts, rubrics, and a platform-specific content calendar."

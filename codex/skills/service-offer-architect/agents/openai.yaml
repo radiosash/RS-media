@@ -1,0 +1,4 @@
+interface:
+  display_name: "Архитектор клиентского предложения"
+  short_description: "Раскладывает услуги в детальные клиентские модули"
+  default_prompt: "Use $service-offer-architect to turn this service into a detailed client-facing module with chronology, tools, outputs, metrics, and mechanism logic."

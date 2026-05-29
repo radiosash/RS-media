@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audience Knowledge Manager"
+  short_description: "Карта ЦА из инсайтов и языка аудитории"
+  default_prompt: "Use $audience-knowledge-manager to turn audience observations into segments, pains, desires, objections, language, and content opportunities."

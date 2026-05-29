@@ -1,0 +1,4 @@
+interface:
+  display_name: "Распаковка личности"
+  short_description: "Распаковка с предпросмотром перед Notion"
+  default_prompt: "Используй $personality-notion-pipeline, чтобы сделать распаковку личности, показать готовый текст для согласования и только после подтверждения создать страницу в Notion."

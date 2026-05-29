@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Marketing Director"
+  short_description: "Стратегический директор контент-системы"
+  default_prompt: "Use $content-marketing-director to route a content-marketing task across Notion memory, audience insights, ideas, planning, copywriting, stories, Reels, and analytics."
